@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>최저가 배송비 비교 · 안내</title>
+<meta name="description" content="최저가 배송비 비교 — 개인정보처리방침, 이용약관, 고객지원 안내">
+<style>
+:root {
+  --bg: #F6F7F9; --card: #FFFFFF; --ink: #111214; --quiet: #636870; --line: #E4E6EA;
+  --accent: #0B875B; --accent-bg: rgba(11,135,91,.12); --key: #111214; --on-key: #FFFFFF;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121419; --card: #1B1E25; --ink: #F1F2F5; --quiet: #B4B9C3; --line: #2E323B; --accent-bg: rgba(255,255,255,.08); --key: #F1F2F5; --on-key: #121419; }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Noto Sans KR", sans-serif;
+  font-size: 15px; line-height: 1.68; word-break: keep-all; overflow-wrap: break-word;
+  -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent;
+  padding: calc(20px + env(safe-area-inset-top)) 16px calc(36px + env(safe-area-inset-bottom));
+}
+.doc { max-width: 720px; margin: 0 auto; }
+header { margin: 6px 0 16px; }
+.kicker { margin: 0 0 6px; font-size: 12.5px; font-weight: 700; color: var(--accent); letter-spacing: .02em; }
+h1 { margin: 0 0 8px; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; }
+.tagline { margin: 0; font-size: 14px; color: var(--quiet); }
+.menu { display: grid; gap: 10px; margin: 16px 0 18px; }
+.item {
+  display: block; padding: 14px 16px; border-radius: 16px; text-decoration: none;
+  background: var(--card); border: 1px solid var(--line); color: var(--ink);
+}
+.item strong { display: block; font-size: 15.5px; font-weight: 800; margin-bottom: 2px; }
+.item span { display: block; font-size: 12.5px; color: var(--quiet); }
+.all {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
+  border-radius: 999px; background: var(--key); color: var(--on-key);
+  text-decoration: none; font-size: 13.5px; font-weight: 700;
+}
+footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--quiet); }
+footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+@media (min-width: 640px) { h1 { font-size: 30px; } .menu { grid-template-columns: repeat(3, 1fr); } .item { min-height: 112px; } }
+</style>
+</head>
+<body>
+<main class="doc">
+  <header>
+    <p class="kicker">kr.maker.lowestprice</p>
+    <h1>최저가 배송비 비교</h1>
+    <p class="tagline">상품가·배송비·쿠폰·도서산간 추가비·단가를 한눈에 비교해 최저가를 찾아보세요.</p>
+  </header>
+  <nav class="menu" aria-label="앱 약관 및 지원">
+    <a class="item" href="./privacy.html"><strong>개인정보처리방침</strong><span>수집하는 정보와 이용 방법 안내</span></a>
+    <a class="item" href="./terms.html"><strong>이용약관</strong><span>서비스 이용 조건과 안내 사항</span></a>
+    <a class="item" href="./support.html"><strong>고객지원</strong><span>자주 묻는 질문과 문의처</span></a>
+  </nav>
+  <a class="all" href="../">← 전체 앱 목록</a>
+  <footer>개발자 안형준 · 문의 <a href="mailto:a7203@daum.net">a7203@daum.net</a></footer>
+</main>
+</body>
+</html>
